@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>देसी मॉडल वीडियो - Desi Models Videos</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;700;900&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <!-- शीर्ष बार - Top Bar -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-hindi">🎬 देसी मॉडल</span>
+                <span class="logo-english">Desi Videos</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- मॉडल कैरोसेल और प्लान्स - Model Carousel & Plans -->
+    <section class="top-carousel">
+        <div class="carousel-container">
+            <!-- Round Model Photos Carousel -->
+            <div class="round-carousel" id="roundCarousel">
+                <!-- Photos will be loaded by JavaScript -->
+            </div>
+            
+            <!-- Quick Plans Strip -->
+            <div class="quick-plans">
+                <div class="quick-plan-item" onclick="window.location.href='https://imjo.in/Kk8bhy'">
+                    <div class="plan-icon">🥈</div>
+                    <div class="plan-info">
+                        <div class="plan-name">Silver</div>
+                        <div class="plan-price">₹99</div>
+                    </div>
+                </div>
+                <div class="quick-plan-item featured" onclick="window.location.href='https://imjo.in/2unJyw'">
+                    <div class="plan-icon">🥇</div>
+                    <div class="plan-info">
+                        <div class="plan-name">Gold</div>
+                        <div class="plan-price">₹199</div>
+                    </div>
+                    <div class="hot-badge">🔥 HOT</div>
+                </div>
+                <div class="quick-plan-item" onclick="window.location.href='https://imjo.in/3qPwCx'">
+                    <div class="plan-icon">💎</div>
+                    <div class="plan-info">
+                        <div class="plan-name">Platinum</div>
+                        <div class="plan-price">₹299</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- मुख्य बैनर - Main Banner -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    🌟 देसी मॉडल के वीडियो देखें 🌟
+                    <br>
+                    <span class="hero-subtitle">Watch Desi Model Videos</span>
+                </h1>
+                <p class="hero-text">
+                    ✨ सुंदर भारतीय मॉडल के खास वीडियो<br>
+                    ✨ Beautiful Indian Model Special Videos
+                </p>
+                <div class="hero-features">
+                    <div class="feature-tag">🎥 100+ वीडियो</div>
+                    <div class="feature-tag">📱 मोबाइल में देखें</div>
+                    <div class="feature-tag">⚡ तुरंत मिलेगा</div>
+                </div>
+                <a href="#plans" class="btn-big">
+                    🛒 अभी खरीदें - सिर्फ ₹99
+                    <br>
+                    <span style="font-size: 0.8em;">Buy Now - Only ₹99</span>
+                </a>
+            </div>
+            <div class="hero-images">
+                <div class="image-grid" id="imageGrid"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- कैसे काम करता है - How It Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">
+                📋 कैसे खरीदें?
+                <br>
+                <span class="section-subtitle">How to Buy?</span>
+            </h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1️⃣</div>
+                    <div class="step-icon">👆</div>
+                    <h3>प्लान चुनें<br>Choose Plan</h3>
+                    <p>अपना पसंदीदा प्लान चुनें</p>
+                </div>
+                <div class="step-arrow">➡️</div>
+                <div class="step">
+                    <div class="step-number">2️⃣</div>
+                    <div class="step-icon">💳</div>
+                    <h3>पैसे दें<br>Pay Money</h3>
+                    <p>UPI, Card से पेमेंट करें</p>
+                </div>
+                <div class="step-arrow">➡️</div>
+                <div class="step">
+                    <div class="step-number">3️⃣</div>
+                    <div class="step-icon">📱</div>
+                    <h3>वीडियो पाएं<br>Get Videos</h3>
+                    <p>तुरंत वीडियो मिलेगा WhatsApp पर</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- प्लान - Pricing Plans -->
+    <section id="plans" class="plans">
+        <div class="container">
+            <h2 class="section-title">
+                💰 प्लान चुनें - Choose Plan
+            </h2>
+            <div class="plans-grid">
+                
+                <!-- सिल्वर प्लान - Silver Plan -->
+                <div class="plan-card">
+                    <div class="plan-badge">🥈 सिल्वर</div>
+                    <div class="plan-price">
+                        <span class="price-big">₹99</span>
+                        <span class="price-text">सिर्फ / Only</span>
+                    </div>
+                    <div class="plan-features">
+                        <div class="feature">✅ 100+ वीडियो मिलेंगे</div>
+                        <div class="feature">✅ HD Quality</div>
+                        <div class="feature">✅ जिंदगी भर देखें</div>
+                        <div class="feature">✅ WhatsApp Support</div>
+                    </div>
+                    <a href="https://imjo.in/Kk8bhy" target="_blank" class="btn-plan">
+                        खरीदें - BUY NOW
+                    </a>
+                </div>
+
+                <!-- गोल्ड प्लान - Gold Plan (Popular) -->
+                <div class="plan-card popular">
+                    <div class="popular-badge">🔥 सबसे ज्यादा बिकता है!</div>
+                    <div class="plan-badge">🥇 गोल्ड</div>
+                    <div class="plan-price">
+                        <span class="price-big">₹199</span>
+                        <span class="price-text">सिर्फ / Only</span>
+                    </div>
+                    <div class="plan-features">
+                        <div class="feature">✅ सभी सिल्वर वीडियो</div>
+                        <div class="feature">✅ बॉलीवुड मॉडल वीडियो</div>
+                        <div class="feature">✅ 4K Quality</div>
+                        <div class="feature">✅ जिंदगी भर देखें</div>
+                        <div class="feature">⭐ Extra Bonus Videos</div>
+                    </div>
+                    <a href="https://imjo.in/2unJyw" target="_blank" class="btn-plan">
+                        खरीदें - BUY NOW
+                    </a>
+                </div>
+
+                <!-- प्लेटिनम प्लान - Platinum Plan -->
+                <div class="plan-card">
+                    <div class="plan-badge">💎 प्लेटिनम</div>
+                    <div class="plan-price">
+                        <span class="price-big">₹299</span>
+                        <span class="price-text">सिर्फ / Only</span>
+                    </div>
+                    <div class="plan-features">
+                        <div class="feature">✅ सभी वीडियो मिलेंगे</div>
+                        <div class="feature">✅ हर महीने नए वीडियो</div>
+                        <div class="feature">✅ पहले आपको मिलेगा</div>
+                        <div class="feature">✅ Premium Support</div>
+                        <div class="feature">⭐ VIP Member</div>
+                    </div>
+                    <a href="https://imjo.in/3qPwCx" target="_blank" class="btn-plan">
+                        खरीदें - BUY NOW
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- क्यों हमसे खरीदें - Why Buy From Us -->
+    <section class="why-us">
+        <div class="container">
+            <h2 class="section-title">
+                ⭐ हम ही क्यों?
+                <br>
+                <span class="section-subtitle">Why Us?</span>
+            </h2>
+            <div class="benefits-grid">
+                <div class="benefit">
+                    <div class="benefit-icon">🔒</div>
+                    <h3>100% सुरक्षित<br>100% Safe</h3>
+                    <p>आपका डेटा सुरक्षित है</p>
+                </div>
+                <div class="benefit">
+                    <div class="benefit-icon">⚡</div>
+                    <h3>तुरंत मिलेगा<br>Instant Access</h3>
+                    <p>पेमेंट के बाद तुरंत</p>
+                </div>
+                <div class="benefit">
+                    <div class="benefit-icon">📱</div>
+                    <h3>WhatsApp Support<br>व्हाट्सएप सपोर्ट</h3>
+                    <p>24/7 मदद मिलेगी</p>
+                </div>
+                <div class="benefit">
+                    <div class="benefit-icon">💯</div>
+                    <h3>असली वीडियो<br>Real Videos</h3>
+                    <p>100% Original Content</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- गैलरी झलक - Gallery Preview -->
+    <section class="gallery-preview">
+        <div class="container">
+            <h2 class="section-title">
+                📸 मॉडल की झलक
+                <br>
+                <span class="section-subtitle">Model Preview</span>
+            </h2>
+            <div class="gallery-scroll" id="galleryScroll"></div>
+            <p class="gallery-note">
+                ⚠️ ये सिर्फ झलक है - असली वीडियो खरीदने के बाद मिलेगा<br>
+                This is just preview - Real videos after purchase
+            </p>
+        </div>
+    </section>
+
+    <!-- समीक्षा - Reviews -->
+    <section class="reviews">
+        <div class="container">
+            <h2 class="section-title">
+                💬 लोगों की राय
+                <br>
+                <span class="section-subtitle">Customer Reviews</span>
+            </h2>
+            <div class="reviews-grid">
+                <div class="review">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"बहुत बढ़िया वीडियो हैं! पैसा वसूल!"</p>
+                    <p class="reviewer">- राज, मुंबई</p>
+                </div>
+                <div class="review">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"तुरंत मिल गया! सच में अच्छा है"</p>
+                    <p class="reviewer">- अमित, दिल्ली</p>
+                </div>
+                <div class="review">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"Gold plan लिया, मस्त है!"</p>
+                    <p class="reviewer">- विकास, पुणे</p>
+                </div>
+                <div class="review">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"Best quality videos! Worth it"</p>
+                    <p class="reviewer">- सुरेश, बैंगलोर</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ऑफर - Limited Offer -->
+    <section class="offer">
+        <div class="container">
+            <div class="offer-content">
+                <div class="offer-badge">🔥 आज का ऑफर!</div>
+                <h2 class="offer-title">
+                    अभी खरीदें और पाएं 50% छूट!
+                    <br>
+                    <span style="font-size: 0.7em;">Buy Now & Get 50% OFF!</span>
+                </h2>
+                <div class="timer" id="timer">
+                    <div class="time-box">
+                        <span id="hours" class="time-num">23</span>
+                        <span class="time-label">घंटे<br>Hours</span>
+                    </div>
+                    <div class="time-sep">:</div>
+                    <div class="time-box">
+                        <span id="minutes" class="time-num">59</span>
+                        <span class="time-label">मिनट<br>Min</span>
+                    </div>
+                    <div class="time-sep">:</div>
+                    <div class="time-box">
+                        <span id="seconds" class="time-num">59</span>
+                        <span class="time-label">सेकंड<br>Sec</span>
+                    </div>
+                </div>
+                <a href="https://imjo.in/2unJyw" target="_blank" class="btn-offer">
+                    🎁 ऑफर पाएं - CLAIM OFFER
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- फुटर - Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    🎬 देसी मॉडल वीडियो
+                </div>
+                <div class="footer-text">
+                    © 2025 All Rights Reserved<br>
+                    Made with ❤️ in India
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Purchase Notification Popup -->
+    <div id="purchaseNotification" class="purchase-popup">
+        <div class="popup-icon">✅</div>
+        <div class="popup-content">
+            <div class="popup-name" id="popupName">Suresh Kumar</div>
+            <div class="popup-text">ने अभी प्लान खरीदा!</div>
+            <div class="popup-time" id="popupTime">15 seconds ago</div>
+        </div>
+        <button class="popup-close" onclick="closeNotification()">✕</button>
+    </div>
+
+    <!-- Hidden Admin Panel (Secret Access Only) -->
+    <div id="secretAdminPanel" class="admin-panel" style="display: none;">
+        <div class="admin-header">
+            <h2>🔐 Admin Analytics Dashboard</h2>
+            <button onclick="closeAdminPanel()" class="admin-close">✕</button>
+        </div>
+        <div class="admin-content">
+            <div class="admin-section">
+                <h3>📊 Visitor Statistics</h3>
+                <div class="stat-grid">
+                    <div class="stat-box">
+                        <div class="stat-label">Total Visits</div>
+                        <div class="stat-value" id="adminTotalVisits">0</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-label">Unique Visitors</div>
+                        <div class="stat-value" id="adminUniqueVisitors">0</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-label">Today's Visits</div>
+                        <div class="stat-value" id="adminTodayVisits">0</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-label">Return Visitors</div>
+                        <div class="stat-value" id="adminReturnVisitors">0</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="admin-section">
+                <h3>💰 Plan Clicks & Conversions</h3>
+                <div class="plan-stats">
+                    <div class="plan-stat-item">
+                        <div class="plan-stat-name">🥈 Silver Plan (₹99)</div>
+                        <div class="plan-stat-clicks" id="silverClicks">0 clicks</div>
+                        <a href="https://imjo.in/Kk8bhy" target="_blank" class="verify-link">Verify Link</a>
+                    </div>
+                    <div class="plan-stat-item">
+                        <div class="plan-stat-name">🥇 Gold Plan (₹199)</div>
+                        <div class="plan-stat-clicks" id="goldClicks">0 clicks</div>
+                        <a href="https://imjo.in/2unJyw" target="_blank" class="verify-link">Verify Link</a>
+                    </div>
+                    <div class="plan-stat-item">
+                        <div class="plan-stat-name">💎 Platinum Plan (₹299)</div>
+                        <div class="plan-stat-clicks" id="platinumClicks">0 clicks</div>
+                        <a href="https://imjo.in/3qPwCx" target="_blank" class="verify-link">Verify Link</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="admin-section">
+                <h3>🕐 Activity Timeline</h3>
+                <div class="activity-log" id="activityLog">
+                    <div class="activity-item">Loading recent activities...</div>
+                </div>
+            </div>
+            
+            <div class="admin-section">
+                <h3>⚙️ Actions</h3>
+                <div class="admin-actions">
+                    <button onclick="resetAnalytics()" class="admin-btn danger">🗑️ Reset All Data</button>
+                    <button onclick="exportAnalytics()" class="admin-btn">📥 Export Data</button>
+                    <button onclick="refreshStats()" class="admin-btn">🔄 Refresh Stats</button>
+                </div>
+            </div>
+            
+            <div class="admin-footer">
+                <p>⚠️ This is a secure admin-only panel. Keep your access method secret.</p>
+                <p>Last Updated: <span id="lastUpdated">--</span></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
